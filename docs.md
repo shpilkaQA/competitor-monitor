@@ -13,7 +13,7 @@
 ## Структура проекта
 
 ```
-4.8_ProxyAPI/
+competitor-monitor/
 │
 ├── backend/                     # Backend модуль
 │   ├── __init__.py
